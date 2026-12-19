@@ -1,0 +1,15 @@
+data/
+out/
+**/data/
+**/out/
+_staging/
+.venv/
+__pycache__/
+*.pt
+*.mp4
+*.mov
+*.pkl
+.DS_Store
+output/
+**/output/
+**/weights/

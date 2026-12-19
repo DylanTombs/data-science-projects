@@ -1,0 +1,8 @@
+websockets>=12
+numpy
+scipy
+python-igraph
+leidenalg
+fa2-modified
+matplotlib
+pillow

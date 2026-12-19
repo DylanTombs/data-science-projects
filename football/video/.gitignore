@@ -1,0 +1,5 @@
+out/
+weights/
+*.pt
+*.mp4
+*.mov
